@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-02T01:02:21.842Z
+// Fichier généré automatiquement le 2026-12-03T06:06:47.150Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "1:02:21 AM 12/2/2026";
+export const lastUpdate = "6:06:47 AM 12/3/2026";
 
 export const sources = [
     {
@@ -172,6 +172,116 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "9DndD57Glqg",
+        "videoId": "9DndD57Glqg",
+        "title": "Pourquoi ta limite Claude Code part aussi vite ?",
+        "author": "Etienne Tillier",
+        "source": "@EtienneTillierStudio",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=9DndD57Glqg",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Etienne Tillier : Pourquoi ta limite Claude Code part aussi vite ?..."
+    },
+    {
+        "id": "uePuc2Iw0o8",
+        "videoId": "uePuc2Iw0o8",
+        "title": "13 Skills indispensables pour Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=uePuc2Iw0o8",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : 13 Skills indispensables pour Claude !..."
+    },
+    {
+        "id": "a6_K6GHCeAg",
+        "videoId": "a6_K6GHCeAg",
+        "title": "Pourquoi Anthropic freine l’IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=a6_K6GHCeAg",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Pourquoi Anthropic freine l’IA..."
+    },
+    {
+        "id": "dQZegF9gWj8",
+        "videoId": "dQZegF9gWj8",
+        "title": "Ca y est, l'IA se met en Pause ! Le moment est fou",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=dQZegF9gWj8",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Ca y est, l'IA se met en Pause ! Le moment est fou..."
+    },
+    {
+        "id": "rxicQmadq0w",
+        "videoId": "rxicQmadq0w",
+        "title": "Ca y est, l'IA se met en Pause ! Le moment est fou + La French Tech",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=rxicQmadq0w",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Ca y est, l'IA se met en Pause ! Le moment est fou + La French Tech..."
+    },
+    {
+        "id": "-HzA6H7c1r4",
+        "videoId": "-HzA6H7c1r4",
+        "title": "Apple-OpenAI : guerre des usines",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=-HzA6H7c1r4",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Apple-OpenAI : guerre des usines..."
+    },
+    {
+        "id": "ze3nSlhLeDQ",
+        "videoId": "ze3nSlhLeDQ",
+        "title": "Le vrai problème de GPT-6.2 Astra (actu IA)",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=ze3nSlhLeDQ",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Le vrai problème de GPT-6.2 Astra (actu IA)..."
+    },
+    {
+        "id": "aK5CtAZBsI4",
+        "videoId": "aK5CtAZBsI4",
+        "title": "Le problème de Notion avec l’IA #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=aK5CtAZBsI4",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Le problème de Notion avec l’IA #actu..."
+    },
+    {
+        "id": "wRDGnzi90Dc",
+        "videoId": "wRDGnzi90Dc",
+        "title": "J'utilise ChatGPT Dots depuis 2 mois – Voici ce que j'ai appris",
+        "author": "Ludo Salenne",
+        "source": "@LudovicSalenne",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=wRDGnzi90Dc",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Ludo Salenne : J'utilise ChatGPT Dots depuis 2 mois – Voici ce que j'ai appris..."
+    },
+    {
+        "id": "evuQBEQP3wA",
+        "videoId": "evuQBEQP3wA",
+        "title": "Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=evuQBEQP3wA",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia..."
+    },
+    {
         "id": "9mFP0NbWonU",
         "videoId": "9mFP0NbWonU",
         "title": "Arrête de prompter Claude !",
@@ -240,13 +350,13 @@ export const allVideos = [
     {
         "id": "UOU2XKKY3xY",
         "videoId": "UOU2XKKY3xY",
-        "title": "Claude + un skill = un vrai monteur vidéo (3 MÉTHODES)",
+        "title": "J'ai confié mon montage vidéo à Claude (INCROYABLE)",
         "author": "iAlan",
         "source": "@iAlan_automatise",
         "date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=UOU2XKKY3xY",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Claude + un skill = un vrai monteur vidéo (3 MÉTHODES)..."
+        "summary": "Nouveauté de iAlan : J'ai confié mon montage vidéo à Claude (INCROYABLE)..."
     },
     {
         "id": "_VTvWl-TaI0",
@@ -396,13 +506,13 @@ export const allVideos = [
     {
         "id": "OkNAi28pvKM",
         "videoId": "OkNAi28pvKM",
-        "title": "Une question à ChatGPT = une bouteille d'eau ? J'ai tout vérifié",
+        "title": "Mon IA consomme moins que mon frigo (les vrais chiffres)",
         "author": "Ludovic Nédélec",
         "source": "@LudovicNedelec",
         "date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=OkNAi28pvKM",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Une question à ChatGPT = une bouteille d'eau ? J'ai tout vérifié..."
+        "summary": "Nouveauté de Ludovic Nédélec : Mon IA consomme moins que mon frigo (les vrais chiffres)..."
     },
     {
         "id": "qQQSRSrLTlI",
@@ -695,50 +805,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=d_ipyw3f53I",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : Claude permet de transformer un artefact en app !..."
-    },
-    {
-        "id": "wHrHXtnIgfE",
-        "videoId": "wHrHXtnIgfE",
-        "title": "On arrive déjà à la fin du game de l'IA ! Qui gagne ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=wHrHXtnIgfE",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : On arrive déjà à la fin du game de l'IA ! Qui gagne ?..."
-    },
-    {
-        "id": "Gp5p49hWoYs",
-        "videoId": "Gp5p49hWoYs",
-        "title": "Claude Ship d'Anthropic est sorti !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=Gp5p49hWoYs",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Claude Ship d'Anthropic est sorti !..."
-    },
-    {
-        "id": "isNQGgY4gWc",
-        "videoId": "isNQGgY4gWc",
-        "title": "On arrive déjà à la fin du game de l'IA ! Qui gagne ? + Tuto NOD de N8N",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=isNQGgY4gWc",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : On arrive déjà à la fin du game de l'IA ! Qui gagne ? + Tuto NOD de N8N..."
-    },
-    {
-        "id": "zn_hFhASRXM",
-        "videoId": "zn_hFhASRXM",
-        "title": "Inkling 2, le modele local qui change tout !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=zn_hFhASRXM",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Inkling 2, le modele local qui change tout !..."
     },
     {
         "id": "XBn5aJPq6RU",
@@ -1188,17 +1254,6 @@ export const allVideos = [
         "summary": "Nouveauté de Ludo Salenne : Repose en Paix, Internet. (1983 - 2027)..."
     },
     {
-        "id": "RfZtFqQlMrk",
-        "videoId": "RfZtFqQlMrk",
-        "title": "Claude peut trouver ton prochain client payant pour toi !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-21",
-        "url": "https://www.youtube.com/watch?v=RfZtFqQlMrk",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude peut trouver ton prochain client payant pour toi !..."
-    },
-    {
         "id": "_i12oRKm8pc",
         "videoId": "_i12oRKm8pc",
         "title": "Tout comprendre aux agents IA en 28 minutes",
@@ -1364,17 +1419,6 @@ export const allVideos = [
         "summary": "Nouveauté de Yassine Sdiri : J’ai 300’000 abonnés et je repars de zéro..."
     },
     {
-        "id": "3Xy-H0sZFY8",
-        "videoId": "3Xy-H0sZFY8",
-        "title": "Yann Lecun marque un point contre les LLM #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-17",
-        "url": "https://www.youtube.com/watch?v=3Xy-H0sZFY8",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Yann Lecun marque un point contre les LLM #actu..."
-    },
-    {
         "id": "PtZQA-8ISkk",
         "videoId": "PtZQA-8ISkk",
         "title": "DeepSeek dévoile le secret de ses optimisations GPU (DeepInfer)",
@@ -1417,17 +1461,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=q9jEu-Kf4J0",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Recycle ton vieil IPad avec Claude Code 😎..."
-    },
-    {
-        "id": "P1ciDsrNWYY",
-        "videoId": "P1ciDsrNWYY",
-        "title": "J’ai visité une usine d’IA en Chine 🇨🇳",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-16",
-        "url": "https://www.youtube.com/watch?v=P1ciDsrNWYY",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : J’ai visité une usine d’IA en Chine 🇨🇳..."
     },
     {
         "id": "C7_ZzeSTxI4",
@@ -1538,17 +1571,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Q6axXz-YOcY",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Ne laisse jamais Claude Code coder  sans ces règles !..."
-    },
-    {
-        "id": "JWXnlpsqzMU",
-        "videoId": "JWXnlpsqzMU",
-        "title": "Créer un jeu 3D avec Claude Code et Blender et biensur cet outil incroyable",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-14",
-        "url": "https://www.youtube.com/watch?v=JWXnlpsqzMU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Créer un jeu 3D avec Claude Code et Blender et biensur cet outil incroyable..."
     },
     {
         "id": "kwTL0FhRhAw",
@@ -1714,17 +1736,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Zu2W4EMGWoE",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Claude Fable 5.2 peut gérer 1000 agents IA et ça change TOUT..."
-    },
-    {
-        "id": "H3Q-S3IMbII",
-        "videoId": "H3Q-S3IMbII",
-        "title": "J'ai créé un FAUX produit avec l'IA #arnaque #ia #intelligenceartificielle",
-        "author": "Ludo Salenne",
-        "source": "@LudovicSalenne",
-        "date": "2026-11-10",
-        "url": "https://www.youtube.com/watch?v=H3Q-S3IMbII",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : J'ai créé un FAUX produit avec l'IA #arnaque #ia #intelligenceartificielle..."
     },
     {
         "id": "BkJcDka6x48",
