@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-04T14:15:18.814Z
+// Fichier généré automatiquement le 2026-12-05T15:07:32.658Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "2:15:18 PM 12/4/2026";
+export const lastUpdate = "3:07:32 PM 12/5/2026";
 
 export const sources = [
     {
@@ -172,6 +172,50 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "WRq1p9MUYuU",
+        "videoId": "WRq1p9MUYuU",
+        "title": "Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=WRq1p9MUYuU",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !..."
+    },
+    {
+        "id": "UndBSl4Tklo",
+        "videoId": "UndBSl4Tklo",
+        "title": "OpenAI Dots expliqué",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=UndBSl4Tklo",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : OpenAI Dots expliqué..."
+    },
+    {
+        "id": "ZhAzckEkk5U",
+        "videoId": "ZhAzckEkk5U",
+        "title": "GPT-6.2 : le génie stupide #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=ZhAzckEkk5U",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : GPT-6.2 : le génie stupide #actu..."
+    },
+    {
+        "id": "CQFrnUx1i2s",
+        "videoId": "CQFrnUx1i2s",
+        "title": "Claude : Le nouveau théorème",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=CQFrnUx1i2s",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Claude : Le nouveau théorème..."
+    },
+    {
         "id": "IUHRVsD31sQ",
         "videoId": "IUHRVsD31sQ",
         "title": "J'ai donné un numéro WhatsApp à Claude et c'est fou...",
@@ -181,6 +225,28 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=IUHRVsD31sQ",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : J'ai donné un numéro WhatsApp à Claude et c'est fou......"
+    },
+    {
+        "id": "WJk0H6nqrdY",
+        "videoId": "WJk0H6nqrdY",
+        "title": "Dots : ChatGPT ne répond plus, il agit",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=WJk0H6nqrdY",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Dots : ChatGPT ne répond plus, il agit..."
+    },
+    {
+        "id": "puMLKVZ6rHE",
+        "videoId": "puMLKVZ6rHE",
+        "title": "Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=puMLKVZ6rHE",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue..."
     },
     {
         "id": "u9Sw8ii2bTE",
@@ -214,6 +280,50 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=hfD5sRZaUIA",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Le plus grand perdant de la bulle de l’IA #actu..."
+    },
+    {
+        "id": "0RS_Aw3Lj2g",
+        "videoId": "0RS_Aw3Lj2g",
+        "title": "Claude vient de bouleverser la cryptographie",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=0RS_Aw3Lj2g",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Claude vient de bouleverser la cryptographie..."
+    },
+    {
+        "id": "WvdS73fSziI",
+        "videoId": "WvdS73fSziI",
+        "title": "Ta Smart TV sans pub : Claude la nettoie en Wi-Fi",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=WvdS73fSziI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Ta Smart TV sans pub : Claude la nettoie en Wi-Fi..."
+    },
+    {
+        "id": "X3nY-wKBWKE",
+        "videoId": "X3nY-wKBWKE",
+        "title": "Comment Claude est en train de TUER les logiciels (et comment s'en sortir)",
+        "author": "Louis Graffeuil",
+        "source": "@LouisGraffeuil",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=X3nY-wKBWKE",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Louis Graffeuil : Comment Claude est en train de TUER les logiciels (et comment s'en sortir)..."
+    },
+    {
+        "id": "chiee1He9no",
+        "videoId": "chiee1He9no",
+        "title": "« Fait avec l'IA » = 31,5 % de clics en moins : comment s'en servir sans faire fuir (conférence)",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=chiee1He9no",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : « Fait avec l'IA » = 31,5 % de clics en moins : comment s'en servir sans faire fuir (conférence)..."
     },
     {
         "id": "yZkZuo7vTY0",
@@ -544,39 +654,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=TRngjRxeYZk",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : Arrête de glisser tes PDF dans Claude !..."
-    },
-    {
-        "id": "r8SMKZ2Ex1E",
-        "videoId": "r8SMKZ2Ex1E",
-        "title": "Claude : sabotage ou sécurité ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=r8SMKZ2Ex1E",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Claude : sabotage ou sécurité ?..."
-    },
-    {
-        "id": "_jaXxh0xFHU",
-        "videoId": "_jaXxh0xFHU",
-        "title": "Le remplacement par l'IA est-il encore un choix ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=_jaXxh0xFHU",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Le remplacement par l'IA est-il encore un choix ?..."
-    },
-    {
-        "id": "BkqXPNMAy2w",
-        "videoId": "BkqXPNMAy2w",
-        "title": "Le remplacement par l'IA est-il encore un choix ? + Comprendre les Orchestrateurs IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=BkqXPNMAy2w",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Le remplacement par l'IA est-il encore un choix ? + Comprendre les Orchestrateurs IA..."
     },
     {
         "id": "BvyeRMQmOLM",
@@ -1155,17 +1232,6 @@ export const allVideos = [
         "summary": "Nouveauté de Baptiste Simard - IA : Ton appli codée avec l'IA, version designer (Unslop + Claude Code)..."
     },
     {
-        "id": "bZKvzmgGCnk",
-        "videoId": "bZKvzmgGCnk",
-        "title": "Claude vient de lancer une mise à jour énorme !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=bZKvzmgGCnk",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude vient de lancer une mise à jour énorme !..."
-    },
-    {
         "id": "BJ0pX_RqneY",
         "videoId": "BJ0pX_RqneY",
         "title": "Olares One : ce MONSTRE fait tourner mes agents IA en local",
@@ -1234,13 +1300,13 @@ export const allVideos = [
     {
         "id": "kMIBqLAaQQ4",
         "videoId": "kMIBqLAaQQ4",
-        "title": "25 façons d'utiliser Claude qui vont changer votre vie",
+        "title": "25 utilisations de Claude que presque personne ne connaît",
         "author": "Ludovic Nédélec",
         "source": "@LudovicNedelec",
         "date": "2026-11-23",
         "url": "https://www.youtube.com/watch?v=kMIBqLAaQQ4",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : 25 façons d'utiliser Claude qui vont changer votre vie..."
+        "summary": "Nouveauté de Ludovic Nédélec : 25 utilisations de Claude que presque personne ne connaît..."
     },
     {
         "id": "eRdwMBKLYYA",
@@ -1351,17 +1417,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=3R0QaSfyh0g",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : 3 Nouveautés incroyables dans Copilot !..."
-    },
-    {
-        "id": "8B-9rBKZ-w4",
-        "videoId": "8B-9rBKZ-w4",
-        "title": "Claude m’a banni #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-19",
-        "url": "https://www.youtube.com/watch?v=8B-9rBKZ-w4",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Claude m’a banni #actu..."
     },
     {
         "id": "NIX47qhjZUg",
@@ -1617,17 +1672,6 @@ export const allVideos = [
         "summary": "Nouveauté de Nerdy Kings : Abacus AI : La FIN des abonnements IA ?..."
     },
     {
-        "id": "8-LHBWkyOQA",
-        "videoId": "8-LHBWkyOQA",
-        "title": "Joue à tes jeux PS2 à deux, même si ton ami n'a pas le jeu",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=8-LHBWkyOQA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Joue à tes jeux PS2 à deux, même si ton ami n'a pas le jeu..."
-    },
-    {
         "id": "t3jS0Af12a8",
         "videoId": "t3jS0Af12a8",
         "title": "La Chute du Patron de Nvidia (Jensen Huang)",
@@ -1659,28 +1703,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=DG8wUtLntDs",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Claude : Créer ta première équipe d'Agents IA en 30 min ! (sans coder)..."
-    },
-    {
-        "id": "rBpbk46PrnA",
-        "videoId": "rBpbk46PrnA",
-        "title": "Ils ont trouvé comment supprimer la censure des IA (HERETIC 2.0)",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=rBpbk46PrnA",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Ils ont trouvé comment supprimer la censure des IA (HERETIC 2.0)..."
-    },
-    {
-        "id": "zYfNpbfQjwU",
-        "videoId": "zYfNpbfQjwU",
-        "title": "Le Weight-Space programming !",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=zYfNpbfQjwU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Le Weight-Space programming !..."
     },
     {
         "id": "-Y9jcGqbYos",
@@ -2154,27 +2176,5 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=BmS13TkNH5U",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Les Géants de l'IA avouent qu'ils ne contrôlent plus RIEN (et c'est une bonne nouvelle)..."
-    },
-    {
-        "id": "OxJKNZcVcrs",
-        "videoId": "OxJKNZcVcrs",
-        "title": "OPUS 5.5 remplace un monteur vidéo ?",
-        "author": "Julien Sanson",
-        "source": "@JulienSnsn",
-        "date": "2026-10-05",
-        "url": "https://www.youtube.com/watch?v=OxJKNZcVcrs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Julien Sanson : OPUS 5.5 remplace un monteur vidéo ?..."
-    },
-    {
-        "id": "7OA4DTV55wA",
-        "videoId": "7OA4DTV55wA",
-        "title": "9 outils IA création de contenu : Tous mes outils pour 2027",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-05",
-        "url": "https://www.youtube.com/watch?v=7OA4DTV55wA",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : 9 outils IA création de contenu : Tous mes outils pour 2027..."
     }
 ];
