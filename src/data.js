@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-05T15:07:32.658Z
+// Fichier généré automatiquement le 2026-12-06T15:08:03.238Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "3:07:32 PM 12/5/2026";
+export const lastUpdate = "3:08:03 PM 12/6/2026";
 
 export const sources = [
     {
@@ -172,6 +172,50 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "8YTJ920ymlY",
+        "videoId": "8YTJ920ymlY",
+        "title": "Anthropic bientôt l’entreprise la plus rentable du monde ? #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=8YTJ920ymlY",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Anthropic bientôt l’entreprise la plus rentable du monde ? #actu..."
+    },
+    {
+        "id": "CcZig1W4yTY",
+        "videoId": "CcZig1W4yTY",
+        "title": "Cet agent ia trouvé des clients pendant que tu dors",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=CcZig1W4yTY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Cet agent ia trouvé des clients pendant que tu dors..."
+    },
+    {
+        "id": "Eu_OiX9tDOk",
+        "videoId": "Eu_OiX9tDOk",
+        "title": "Je t'offre mon appli pour générer tes vidéos IA (Higgsfield) !",
+        "author": "Aurélien Fagioli",
+        "source": "@AurelienAutomatisation",
+        "date": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=Eu_OiX9tDOk",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Aurélien Fagioli : Je t'offre mon appli pour générer tes vidéos IA (Higgsfield) !..."
+    },
+    {
+        "id": "Uo-r3pvscAM",
+        "videoId": "Uo-r3pvscAM",
+        "title": "La nouvelle ère de l'IA vient de commencer",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=Uo-r3pvscAM",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : La nouvelle ère de l'IA vient de commencer..."
+    },
+    {
         "id": "WRq1p9MUYuU",
         "videoId": "WRq1p9MUYuU",
         "title": "Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !",
@@ -181,6 +225,17 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=WRq1p9MUYuU",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !..."
+    },
+    {
+        "id": "T8UeggxAFF8",
+        "videoId": "T8UeggxAFF8",
+        "title": "Amazon Ergo : l’IA open piégée",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=T8UeggxAFF8",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Amazon Ergo : l’IA open piégée..."
     },
     {
         "id": "UndBSl4Tklo",
@@ -214,6 +269,39 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=CQFrnUx1i2s",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Claude : Le nouveau théorème..."
+    },
+    {
+        "id": "Pc727InUGwU",
+        "videoId": "Pc727InUGwU",
+        "title": "Ton jeu sur ta Xbox avec Claude : l'outil gratuit de Microsoft",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=Pc727InUGwU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Ton jeu sur ta Xbox avec Claude : l'outil gratuit de Microsoft..."
+    },
+    {
+        "id": "7AVm_KYL5mU",
+        "videoId": "7AVm_KYL5mU",
+        "title": "Le Spotify Wrapped de Claude, gratuit et en français #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=7AVm_KYL5mU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Le Spotify Wrapped de Claude, gratuit et en français #claude #ia..."
+    },
+    {
+        "id": "KiJbWUDxT0U",
+        "videoId": "KiJbWUDxT0U",
+        "title": "Le Spotify Wrapped de Claude, gratuit et en français #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=KiJbWUDxT0U",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Le Spotify Wrapped de Claude, gratuit et en français #claude #ia..."
     },
     {
         "id": "IUHRVsD31sQ",
@@ -555,17 +643,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=R8NAIkLUu0U",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : Comprendre les Orchestrateurs IA : qui décide quelle IA travaille pour vous ?..."
-    },
-    {
-        "id": "GJbiev_wjCw",
-        "videoId": "GJbiev_wjCw",
-        "title": "SAP : l’IA menace 10 000 postes",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=GJbiev_wjCw",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : SAP : l’IA menace 10 000 postes..."
     },
     {
         "id": "-GMiVwQNP-U",
@@ -1154,17 +1231,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : Claude a fait ce que NotebookLM n’a jamais réussi à faire !..."
     },
     {
-        "id": "mAiRdqQ-i9o",
-        "videoId": "mAiRdqQ-i9o",
-        "title": "7 jours, 7 certificats IA de plus en plus difficiles !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=mAiRdqQ-i9o",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : 7 jours, 7 certificats IA de plus en plus difficiles !..."
-    },
-    {
         "id": "0BFWWFNEhl4",
         "videoId": "0BFWWFNEhl4",
         "title": "Claude vient de résoudre un mystère des trous noirs",
@@ -1185,18 +1251,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=lMWgY01M_rU",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : 1025 Pokémon dans un jeu Game Boy Advance (Pokémon Gen 3 Evolved)..."
-    },
-    {
-        "id": "H5x3aF7tGZc",
-        "videoId": "H5x3aF7tGZc",
-        "title": "Deux phrases à dire à Claude #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=H5x3aF7tGZc",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Deux phrases à dire à Claude #Shorts...",
-        "isShort": true
     },
     {
         "id": "5yXFN39CrYc",
@@ -1386,17 +1440,6 @@ export const allVideos = [
         "summary": "Nouveauté de Eliott Meunier : Tout comprendre aux agents IA en 28 minutes..."
     },
     {
-        "id": "z1iAgtvdcjU",
-        "videoId": "z1iAgtvdcjU",
-        "title": "Gemini 4 décevant #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-21",
-        "url": "https://www.youtube.com/watch?v=z1iAgtvdcjU",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Gemini 4 décevant #actu..."
-    },
-    {
         "id": "Oh10qPECSrA",
         "videoId": "Oh10qPECSrA",
         "title": "Clipper les streams GTA 6 gratuitement avec Claude Code",
@@ -1450,17 +1493,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=2WjvB32zXnM",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : La Chine va envahir Taïwan pour l'IA ? #intelligenceartificielle #outilsia #ia..."
-    },
-    {
-        "id": "ER3aFPTVKJg",
-        "videoId": "ER3aFPTVKJg",
-        "title": "Même prompt entre Claude Fable 5.2 et Claude Opus 5.5 mais résultats complètements différents !!",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-19",
-        "url": "https://www.youtube.com/watch?v=ER3aFPTVKJg",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Même prompt entre Claude Fable 5.2 et Claude Opus 5.5 mais résultats complètements différents !!..."
     },
     {
         "id": "ygqWbi-zHfo",
@@ -1551,17 +1583,6 @@ export const allVideos = [
         "summary": "Nouveauté de Ludo Salenne : Le prompt qui a lancé un business en 21 minutes #chatgpt #ia #business..."
     },
     {
-        "id": "q9jEu-Kf4J0",
-        "videoId": "q9jEu-Kf4J0",
-        "title": "Recycle ton vieil IPad avec Claude Code 😎",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-17",
-        "url": "https://www.youtube.com/watch?v=q9jEu-Kf4J0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Recycle ton vieil IPad avec Claude Code 😎..."
-    },
-    {
         "id": "C7_ZzeSTxI4",
         "videoId": "C7_ZzeSTxI4",
         "title": "Google DeepMind vient de franchir une nouvelle étape avec l'IA",
@@ -1626,17 +1647,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=-bDYZKlmc5k",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Des espions chinois pour copier une machine IA  #intelligenceartificielle #outilsia #ia..."
-    },
-    {
-        "id": "ONoR52UMjjo",
-        "videoId": "ONoR52UMjjo",
-        "title": "Ton jeu solo devient multijoueur grâce à l'IA (gratuit, open source)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-14",
-        "url": "https://www.youtube.com/watch?v=ONoR52UMjjo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Ton jeu solo devient multijoueur grâce à l'IA (gratuit, open source)..."
     },
     {
         "id": "dm5hczmpDJw",
