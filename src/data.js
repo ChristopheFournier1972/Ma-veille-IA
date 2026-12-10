@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-09T19:53:40.704Z
+// Fichier généré automatiquement le 2026-12-10T21:54:00.931Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "7:53:40 PM 12/9/2026";
+export const lastUpdate = "9:54:00 PM 12/10/2026";
 
 export const sources = [
     {
@@ -172,6 +172,129 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "34RpydgJtxs",
+        "videoId": "34RpydgJtxs",
+        "title": "Claude rend ton Wifi 10x plus rapide ?",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=34RpydgJtxs",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Claude rend ton Wifi 10x plus rapide ?..."
+    },
+    {
+        "id": "imfiR8D6eck",
+        "videoId": "imfiR8D6eck",
+        "title": "Un des chercheurs qui entraînent Claude vient de révéler ses 4 astuces !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=imfiR8D6eck",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Un des chercheurs qui entraînent Claude vient de révéler ses 4 astuces !..."
+    },
+    {
+        "id": "rj8AewvLiYk",
+        "videoId": "rj8AewvLiYk",
+        "title": "Suno vs YouTube : qui paie l’IA ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=rj8AewvLiYk",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Suno vs YouTube : qui paie l’IA ?..."
+    },
+    {
+        "id": "9zqGFZZlhpA",
+        "videoId": "9zqGFZZlhpA",
+        "title": "Et si l'IA pouvait calmer la politique ? Ce serait pas dommage !",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=9zqGFZZlhpA",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Et si l'IA pouvait calmer la politique ? Ce serait pas dommage !..."
+    },
+    {
+        "id": "Y-e_anV-gm4",
+        "videoId": "Y-e_anV-gm4",
+        "title": "Nano Banana 3 arrive en calques",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=Y-e_anV-gm4",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Nano Banana 3 arrive en calques..."
+    },
+    {
+        "id": "1G9SWVxtwj0",
+        "videoId": "1G9SWVxtwj0",
+        "title": "57 milliards de paramètres avec seulement 8 Go de VRAM ? (+ Test Local)",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=1G9SWVxtwj0",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : 57 milliards de paramètres avec seulement 8 Go de VRAM ? (+ Test Local)..."
+    },
+    {
+        "id": "vvkamQwdkew",
+        "videoId": "vvkamQwdkew",
+        "title": "Cet outil te prévient quand un produit revient en stock",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=vvkamQwdkew",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Cet outil te prévient quand un produit revient en stock..."
+    },
+    {
+        "id": "L9Yl6Kt37q0",
+        "videoId": "L9Yl6Kt37q0",
+        "title": "Le meilleur skill ne s'écrit pas #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=L9Yl6Kt37q0",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Le meilleur skill ne s'écrit pas #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "hEHLFKgJA8s",
+        "videoId": "hEHLFKgJA8s",
+        "title": "Le pirate de Hugging Face, c'était OpenAI #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=hEHLFKgJA8s",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Le pirate de Hugging Face, c'était OpenAI #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "xnGECP1-t4k",
+        "videoId": "xnGECP1-t4k",
+        "title": "Claude Code gère toute ta prospection avec treg #claudecode #prospection",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=xnGECP1-t4k",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Claude Code gère toute ta prospection avec treg #claudecode #prospection..."
+    },
+    {
+        "id": "VNP1_dzNSjE",
+        "videoId": "VNP1_dzNSjE",
+        "title": "Nano Banana 3 : vraiment mieux que ChatGPT, ou juste différent ?",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=VNP1_dzNSjE",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : Nano Banana 3 : vraiment mieux que ChatGPT, ou juste différent ?..."
+    },
+    {
         "id": "iuW6qNhTmyU",
         "videoId": "iuW6qNhTmyU",
         "title": "CLAUDE APPS : crée ton studio IA de A à Z",
@@ -240,13 +363,13 @@ export const allVideos = [
     {
         "id": "shZFPfTaIJc",
         "videoId": "shZFPfTaIJc",
-        "title": "Amazon vient d'entrer dans la course à l'IA (actu IA)",
+        "title": "Amazon vient d’enterrer les modèles chinois ? (actu IA)",
         "author": "Eliott Meunier",
         "source": "@EliottMeunier",
         "date": "2026-12-09",
         "url": "https://www.youtube.com/watch?v=shZFPfTaIJc",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Amazon vient d'entrer dans la course à l'IA (actu IA)..."
+        "summary": "Nouveauté de Eliott Meunier : Amazon vient d’enterrer les modèles chinois ? (actu IA)..."
     },
     {
         "id": "uQY-5oRPGw4",
@@ -418,13 +541,13 @@ export const allVideos = [
     {
         "id": "NHnMkBuflXc",
         "videoId": "NHnMkBuflXc",
-        "title": "Google DeepMind montre le véritable potentiel de l’IA",
+        "title": "Comment Google prédit 64 futurs possibles (WeatherNext 3)",
         "author": "Nerdy Kings",
         "source": "@NerdyKings",
         "date": "2026-12-08",
         "url": "https://www.youtube.com/watch?v=NHnMkBuflXc",
         "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Google DeepMind montre le véritable potentiel de l’IA..."
+        "summary": "Nouveauté de Nerdy Kings : Comment Google prédit 64 futurs possibles (WeatherNext 3)..."
     },
     {
         "id": "ul6GYUSNgIM",
@@ -705,28 +828,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !..."
     },
     {
-        "id": "T8UeggxAFF8",
-        "videoId": "T8UeggxAFF8",
-        "title": "Amazon Ergo : l’IA open piégée",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=T8UeggxAFF8",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Amazon Ergo : l’IA open piégée..."
-    },
-    {
-        "id": "UndBSl4Tklo",
-        "videoId": "UndBSl4Tklo",
-        "title": "OpenAI Dots expliqué",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=UndBSl4Tklo",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : OpenAI Dots expliqué..."
-    },
-    {
         "id": "ZhAzckEkk5U",
         "videoId": "ZhAzckEkk5U",
         "title": "GPT-6.2 : le génie stupide #actu",
@@ -791,17 +892,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=IUHRVsD31sQ",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : J'ai donné un numéro WhatsApp à Claude et c'est fou......"
-    },
-    {
-        "id": "WJk0H6nqrdY",
-        "videoId": "WJk0H6nqrdY",
-        "title": "Dots : ChatGPT ne répond plus, il agit",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=WJk0H6nqrdY",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Dots : ChatGPT ne répond plus, il agit..."
     },
     {
         "id": "hfD5sRZaUIA",
@@ -1147,28 +1237,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : CLAUDE CODE sur un VPS en 9 min !..."
     },
     {
-        "id": "797ecx7ubug",
-        "videoId": "797ecx7ubug",
-        "title": "Ce Skill transforme Claude en un meilleur codeur !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=797ecx7ubug",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Ce Skill transforme Claude en un meilleur codeur !..."
-    },
-    {
-        "id": "nXW8Zz1JANU",
-        "videoId": "nXW8Zz1JANU",
-        "title": "Arrête de demander à Claude d'humaniser ton texte !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=nXW8Zz1JANU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Arrête de demander à Claude d'humaniser ton texte !..."
-    },
-    {
         "id": "uCK24cAakAY",
         "videoId": "uCK24cAakAY",
         "title": "Comment donner une (vraie) mémoire à son IA ?",
@@ -1293,30 +1361,6 @@ export const allVideos = [
         "summary": "Nouveauté de Nerdy Kings : Google DeepMind vient de réaliser l’impensable (AlphaGenome 2)..."
     },
     {
-        "id": "7Px6kYRuHPg",
-        "videoId": "7Px6kYRuHPg",
-        "title": "Celui qui installe cet employé IA, ça peut être toi #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=7Px6kYRuHPg",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Celui qui installe cet employé IA, ça peut être toi #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "b-7M0e4u-M0",
-        "videoId": "b-7M0e4u-M0",
-        "title": "J'ai créé un jeu vidéo pour mon pote #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=b-7M0e4u-M0",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : J'ai créé un jeu vidéo pour mon pote #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "b7euRWmCv-E",
         "videoId": "b7euRWmCv-E",
         "title": "Des IA gratuites chaque jour dans Claude Code #claudecode #ia",
@@ -1326,17 +1370,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=b7euRWmCv-E",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Des IA gratuites chaque jour dans Claude Code #claudecode #ia..."
-    },
-    {
-        "id": "RJVwnyJ4jTE",
-        "videoId": "RJVwnyJ4jTE",
-        "title": "Tier list des 10 nouveaux agents IA #claudecode #agentsia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=RJVwnyJ4jTE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Tier list des 10 nouveaux agents IA #claudecode #agentsia..."
     },
     {
         "id": "qq_qUvCzAMM",
@@ -1614,17 +1647,6 @@ export const allVideos = [
         "summary": "Nouveauté de Nerdy Kings : L’IA apprend en dormant ?..."
     },
     {
-        "id": "p_VC8dSHle4",
-        "videoId": "p_VC8dSHle4",
-        "title": "CapCut, c'est terminé : le montage pro devient gratuit",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-19",
-        "url": "https://www.youtube.com/watch?v=p_VC8dSHle4",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : CapCut, c'est terminé : le montage pro devient gratuit..."
-    },
-    {
         "id": "2WjvB32zXnM",
         "videoId": "2WjvB32zXnM",
         "title": "La Chine va envahir Taïwan pour l'IA ? #intelligenceartificielle #outilsia #ia",
@@ -1678,17 +1700,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ZnfQK-fVDvQ",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : J’ai 300’000 abonnés et je repars de zéro..."
-    },
-    {
-        "id": "PtZQA-8ISkk",
-        "videoId": "PtZQA-8ISkk",
-        "title": "DeepSeek dévoile le secret de ses optimisations GPU (DeepInfer)",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-17",
-        "url": "https://www.youtube.com/watch?v=PtZQA-8ISkk",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : DeepSeek dévoile le secret de ses optimisations GPU (DeepInfer)..."
     },
     {
         "id": "lvqjONjK108",
@@ -1748,13 +1759,13 @@ export const allVideos = [
     {
         "id": "dm5hczmpDJw",
         "videoId": "dm5hczmpDJw",
-        "title": "Prouvé scientifiquement ? Le piège à conna��tre ! #arnaque #ia #intelligenceartificielle",
+        "title": "Prouvé scientifiquement ? Le piège à connaître ! #arnaque #ia #intelligenceartificielle",
         "author": "Ludo Salenne",
         "source": "@LudovicSalenne",
         "date": "2026-11-14",
         "url": "https://www.youtube.com/watch?v=dm5hczmpDJw",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : Prouvé scientifiquement ? Le piège à conna��tre ! #arnaque #ia #intelligenceartificielle..."
+        "summary": "Nouveauté de Ludo Salenne : Prouvé scientifiquement ? Le piège à connaître ! #arnaque #ia #intelligenceartificielle..."
     },
     {
         "id": "kwTL0FhRhAw",
