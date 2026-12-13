@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-12T21:28:59.414Z
+// Fichier généré automatiquement le 2026-12-13T20:50:03.126Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "9:28:59 PM 12/12/2026";
+export const lastUpdate = "8:50:03 PM 12/13/2026";
 
 export const sources = [
     {
@@ -171,6 +171,118 @@ export const themes = [
 ];
 
 export const allVideos = [
+    {
+        "id": "yz5_RE0LA38",
+        "videoId": "yz5_RE0LA38",
+        "title": "Comment l'IA va changer votre vie professionnelle d'ici 2032 (spécial 25-35 ans)",
+        "author": "Simon Music",
+        "source": "@Simon_bcome",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=yz5_RE0LA38",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Simon Music : Comment l'IA va changer votre vie professionnelle d'ici 2032 (spécial 25-35 ans)..."
+    },
+    {
+        "id": "6-1WQUSsH0c",
+        "videoId": "6-1WQUSsH0c",
+        "title": "15 skills essentiels à avoir dans Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=6-1WQUSsH0c",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : 15 skills essentiels à avoir dans Claude !..."
+    },
+    {
+        "id": "uEChQhMIgWE",
+        "videoId": "uEChQhMIgWE",
+        "title": "Claude vient de tuer ma modélisation 3D ?",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=uEChQhMIgWE",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Claude vient de tuer ma modélisation 3D ?..."
+    },
+    {
+        "id": "r89FVaFRlM0",
+        "videoId": "r89FVaFRlM0",
+        "title": "Les 7 IA que je vais garder en 2027 !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=r89FVaFRlM0",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Les 7 IA que je vais garder en 2027 !..."
+    },
+    {
+        "id": "f9ZyoyQ2CaI",
+        "videoId": "f9ZyoyQ2CaI",
+        "title": "Claude Duet arrive, sauf en France",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=f9ZyoyQ2CaI",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Claude Duet arrive, sauf en France..."
+    },
+    {
+        "id": "N4IfJNCw0mo",
+        "videoId": "N4IfJNCw0mo",
+        "title": "11 nouveautés de Claude IA que 99 % des gens IGNORENT",
+        "author": "Yassine Sdiri",
+        "source": "@yassine-sdiri",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=N4IfJNCw0mo",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Yassine Sdiri : 11 nouveautés de Claude IA que 99 % des gens IGNORENT..."
+    },
+    {
+        "id": "0oHlSj_pHEI",
+        "videoId": "0oHlSj_pHEI",
+        "title": "703 prompts pour transformer ton IA en motion designer (gratuit)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=0oHlSj_pHEI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : 703 prompts pour transformer ton IA en motion designer (gratuit)..."
+    },
+    {
+        "id": "jgVErdXn758",
+        "videoId": "jgVErdXn758",
+        "title": "Ce podcast a été monté par Claude (avant / après)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=jgVErdXn758",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Ce podcast a été monté par Claude (avant / après)..."
+    },
+    {
+        "id": "wtwIicRDBho",
+        "videoId": "wtwIicRDBho",
+        "title": "Quelqu'un se sert de ton Wi-Fi ? #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=wtwIicRDBho",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Quelqu'un se sert de ton Wi-Fi ? #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "NtSO3lLe1Ak",
+        "videoId": "NtSO3lLe1Ak",
+        "title": "Je monte mes reels avec Claude Code #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=NtSO3lLe1Ak",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Je monte mes reels avec Claude Code #Shorts...",
+        "isShort": true
+    },
     {
         "id": "kmcJc9GLEJI",
         "videoId": "kmcJc9GLEJI",
@@ -352,13 +464,13 @@ export const allVideos = [
     {
         "id": "cEcZiweplPc",
         "videoId": "cEcZiweplPc",
-        "title": "Nano Banana 3 : tout ce que tu DOIS savoir (COMPLET)",
+        "title": "Nano Banana 3 + Claude Code = sites web animés pour 30 centimes",
         "author": "iAlan",
         "source": "@iAlan_automatise",
         "date": "2026-12-11",
         "url": "https://www.youtube.com/watch?v=cEcZiweplPc",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Nano Banana 3 : tout ce que tu DOIS savoir (COMPLET)..."
+        "summary": "Nouveauté de iAlan : Nano Banana 3 + Claude Code = sites web animés pour 30 centimes..."
     },
     {
         "id": "iocBsJjFMDU",
@@ -752,17 +864,6 @@ export const allVideos = [
         "summary": "Nouveauté de Renaud Dékode : Google devient votre agent IA..."
     },
     {
-        "id": "0NlYZU1wDKY",
-        "videoId": "0NlYZU1wDKY",
-        "title": "La mémoire de votre IA : RAG, second cerveau, qu'est-ce qui marche ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=0NlYZU1wDKY",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : La mémoire de votre IA : RAG, second cerveau, qu'est-ce qui marche ?..."
-    },
-    {
         "id": "NHnMkBuflXc",
         "videoId": "NHnMkBuflXc",
         "title": "Comment Google prédit 64 futurs possibles (WeatherNext 3)",
@@ -940,17 +1041,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=wxUytbHK7F4",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Ton vieux téléphone devient un Stream Deck gratuit..."
-    },
-    {
-        "id": "CcZig1W4yTY",
-        "videoId": "CcZig1W4yTY",
-        "title": "Cet agent ia trouvé des clients pendant que tu dors",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-06",
-        "url": "https://www.youtube.com/watch?v=CcZig1W4yTY",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Cet agent ia trouvé des clients pendant que tu dors..."
     },
     {
         "id": "BizuKknPsBc",
@@ -1195,17 +1285,6 @@ export const allVideos = [
         "summary": "Nouveauté de Etienne Tillier : Pourquoi ta limite Claude Code part aussi vite ?..."
     },
     {
-        "id": "uePuc2Iw0o8",
-        "videoId": "uePuc2Iw0o8",
-        "title": "13 Skills indispensables pour Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=uePuc2Iw0o8",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : 13 Skills indispensables pour Claude !..."
-    },
-    {
         "id": "ze3nSlhLeDQ",
         "videoId": "ze3nSlhLeDQ",
         "title": "2027 : notre dernière année normale ? (actu IA)",
@@ -1250,17 +1329,6 @@ export const allVideos = [
         "summary": "Nouveauté de Baptiste Simard - IA : Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia..."
     },
     {
-        "id": "9mFP0NbWonU",
-        "videoId": "9mFP0NbWonU",
-        "title": "Arrête de prompter Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=9mFP0NbWonU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Arrête de prompter Claude !..."
-    },
-    {
         "id": "-GMiVwQNP-U",
         "videoId": "-GMiVwQNP-U",
         "title": "Une photo + un audio = une vidéo #actu",
@@ -1292,17 +1360,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=UOU2XKKY3xY",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : J'ai confié mon montage vidéo à Claude (INCROYABLE)..."
-    },
-    {
-        "id": "_VTvWl-TaI0",
-        "videoId": "_VTvWl-TaI0",
-        "title": "Combien m'a coûté cette vidéo montée par Claude ?",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=_VTvWl-TaI0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Combien m'a coûté cette vidéo montée par Claude ?..."
     },
     {
         "id": "2V-pObH9FoU",
@@ -1347,18 +1404,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=zVPCGAei2sM",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Jeveration : un modèle pour générer des images #actu..."
-    },
-    {
-        "id": "sBUyjcEs6Iw",
-        "videoId": "sBUyjcEs6Iw",
-        "title": "Les MCP comme tu les utilises, c'est terminé #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=sBUyjcEs6Iw",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Les MCP comme tu les utilises, c'est terminé #Shorts...",
-        "isShort": true
     },
     {
         "id": "OkNAi28pvKM",
@@ -1469,17 +1514,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=XBn5aJPq6RU",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Hypothèse de Riemann : Claude a trouvé, mais il y a un problème..."
-    },
-    {
-        "id": "8ovbGgTjno0",
-        "videoId": "8ovbGgTjno0",
-        "title": "Zelda Ocarina of Time se joue maintenant à deux sur PC",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=8ovbGgTjno0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Zelda Ocarina of Time se joue maintenant à deux sur PC..."
     },
     {
         "id": "11DyoditVmU",
@@ -2030,17 +2064,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=vcphkoQa_Tg",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Ce que j’apprendrais à la place du Prompt Engineering en 2027...."
-    },
-    {
-        "id": "aSlFdE3N-jQ",
-        "videoId": "aSlFdE3N-jQ",
-        "title": "Les Repos IA sur GitHub avec 100,000 étoiles !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-10-28",
-        "url": "https://www.youtube.com/watch?v=aSlFdE3N-jQ",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Les Repos IA sur GitHub avec 100,000 étoiles !..."
     },
     {
         "id": "N0hmPzVKwrk",
