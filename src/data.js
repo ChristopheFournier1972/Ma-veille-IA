@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-16T01:51:23.837Z
+// Fichier généré automatiquement le 2026-12-16T16:38:49.652Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "1:51:23 AM 12/16/2026";
+export const lastUpdate = "4:38:49 PM 12/16/2026";
 
 export const sources = [
     {
@@ -172,6 +172,28 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "MAcS6jjYKnY",
+        "videoId": "MAcS6jjYKnY",
+        "title": "Les 9 meilleurs livres de design transformés en skills pour Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=MAcS6jjYKnY",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Les 9 meilleurs livres de design transformés en skills pour Claude !..."
+    },
+    {
+        "id": "4Ml95Jq5GJc",
+        "videoId": "4Ml95Jq5GJc",
+        "title": "OpenAI TUE la souris et Tetris piège des IA, ouf",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=4Ml95Jq5GJc",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : OpenAI TUE la souris et Tetris piège des IA, ouf..."
+    },
+    {
         "id": "offS93rtUR0",
         "videoId": "offS93rtUR0",
         "title": "OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale",
@@ -183,6 +205,17 @@ export const allVideos = [
         "summary": "Nouveauté de Renaud Dékode : OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale..."
     },
     {
+        "id": "hcwYgoAQ78k",
+        "videoId": "hcwYgoAQ78k",
+        "title": "Musk : son IA pollue 20 fois plus",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=hcwYgoAQ78k",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Musk : son IA pollue 20 fois plus..."
+    },
+    {
         "id": "uwlJ_aBY7k8",
         "videoId": "uwlJ_aBY7k8",
         "title": "Nvidia traque ses propres puces",
@@ -192,6 +225,40 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=uwlJ_aBY7k8",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : Nvidia traque ses propres puces..."
+    },
+    {
+        "id": "WlgnOH9Uu9M",
+        "videoId": "WlgnOH9Uu9M",
+        "title": "J’ai Testé 100 Skills Claude et Voici les Meilleurs",
+        "author": "Yassine Sdiri",
+        "source": "@yassine-sdiri",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=WlgnOH9Uu9M",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Yassine Sdiri : J’ai Testé 100 Skills Claude et Voici les Meilleurs..."
+    },
+    {
+        "id": "QF16Jk8OieQ",
+        "videoId": "QF16Jk8OieQ",
+        "title": "Arrête de surveiller tes IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=QF16Jk8OieQ",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Arrête de surveiller tes IA #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "xh8rswDCwDA",
+        "videoId": "xh8rswDCwDA",
+        "title": "Nano Banana 3 + Claude = un site en 3D #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=xh8rswDCwDA",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Nano Banana 3 + Claude = un site en 3D #claude #ia..."
     },
     {
         "id": "yRsOQrwPtAk",
@@ -864,28 +931,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : Un des chercheurs qui entraînent Claude vient de révéler ses 4 astuces !..."
     },
     {
-        "id": "rj8AewvLiYk",
-        "videoId": "rj8AewvLiYk",
-        "title": "Suno vs YouTube : qui paie l’IA ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=rj8AewvLiYk",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Suno vs YouTube : qui paie l’IA ?..."
-    },
-    {
-        "id": "9zqGFZZlhpA",
-        "videoId": "9zqGFZZlhpA",
-        "title": "Et si l'IA pouvait calmer la politique ? Ce serait pas dommage !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=9zqGFZZlhpA",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Et si l'IA pouvait calmer la politique ? Ce serait pas dommage !..."
-    },
-    {
         "id": "1G9SWVxtwj0",
         "videoId": "1G9SWVxtwj0",
         "title": "57 milliards de paramètres avec seulement 8 Go de VRAM ? (+ Test Local)",
@@ -1018,18 +1063,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ZPhRvdSnB5Q",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Mario Party DS en ligne à 4 : l'émulateur gratuit et open source..."
-    },
-    {
-        "id": "3GpBX-lvJOs",
-        "videoId": "3GpBX-lvJOs",
-        "title": "Cette IA a embauché quatre autres IA #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=3GpBX-lvJOs",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Cette IA a embauché quatre autres IA #Shorts...",
-        "isShort": true
     },
     {
         "id": "5ckJUlLK5og",
@@ -1263,17 +1296,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : La nouvelle ère de l'IA vient de commencer..."
     },
     {
-        "id": "WRq1p9MUYuU",
-        "videoId": "WRq1p9MUYuU",
-        "title": "Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=WRq1p9MUYuU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Voici les cinq skills Claude qui ont le plus grimpé sur GitHub ce mois-ci !..."
-    },
-    {
         "id": "ZhAzckEkk5U",
         "videoId": "ZhAzckEkk5U",
         "title": "GPT-6.2 : le génie stupide #actu",
@@ -1448,17 +1470,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=wRDGnzi90Dc",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : J'utilise ChatGPT Dots depuis 2 mois – Voici ce que j'ai appris..."
-    },
-    {
-        "id": "evuQBEQP3wA",
-        "videoId": "evuQBEQP3wA",
-        "title": "Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=evuQBEQP3wA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia..."
     },
     {
         "id": "-GMiVwQNP-U",
