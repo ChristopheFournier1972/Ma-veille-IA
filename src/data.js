@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-16T16:38:49.652Z
+// Fichier généré automatiquement le 2026-12-17T12:16:48.458Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "4:38:49 PM 12/16/2026";
+export const lastUpdate = "12:16:48 PM 12/17/2026";
 
 export const sources = [
     {
@@ -172,6 +172,40 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "TAFX0F7Kedg",
+        "videoId": "TAFX0F7Kedg",
+        "title": "JEPA : un doctorant défie LeCun",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=TAFX0F7Kedg",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : JEPA : un doctorant défie LeCun..."
+    },
+    {
+        "id": "OAIZKZyr1t8",
+        "videoId": "OAIZKZyr1t8",
+        "title": "Ces IA ont décidé de se sacrifier #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=OAIZKZyr1t8",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Ces IA ont décidé de se sacrifier #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "RzE9jR2-zX4",
+        "videoId": "RzE9jR2-zX4",
+        "title": "Arrête de demander à l'IA de noter ton idée !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=RzE9jR2-zX4",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Arrête de demander à l'IA de noter ton idée !..."
+    },
+    {
         "id": "MAcS6jjYKnY",
         "videoId": "MAcS6jjYKnY",
         "title": "Les 9 meilleurs livres de design transformés en skills pour Claude !",
@@ -181,6 +215,28 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=MAcS6jjYKnY",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : Les 9 meilleurs livres de design transformés en skills pour Claude !..."
+    },
+    {
+        "id": "AGtFMoSt_e4",
+        "videoId": "AGtFMoSt_e4",
+        "title": "Claude, 5 réglages pour déléguer tes tâches !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=AGtFMoSt_e4",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Claude, 5 réglages pour déléguer tes tâches !..."
+    },
+    {
+        "id": "PLtaLHJSWvk",
+        "videoId": "PLtaLHJSWvk",
+        "title": "ChatGPT pilote votre Mac à la voix",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=PLtaLHJSWvk",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : ChatGPT pilote votre Mac à la voix..."
     },
     {
         "id": "4Ml95Jq5GJc",
@@ -229,13 +285,36 @@ export const allVideos = [
     {
         "id": "WlgnOH9Uu9M",
         "videoId": "WlgnOH9Uu9M",
-        "title": "J’ai Testé 100 Skills Claude et Voici les Meilleurs",
+        "title": "6 Claude Skills à Absolument Connaître en 2027",
         "author": "Yassine Sdiri",
         "source": "@yassine-sdiri",
         "date": "2026-12-16",
         "url": "https://www.youtube.com/watch?v=WlgnOH9Uu9M",
         "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Yassine Sdiri : J’ai Testé 100 Skills Claude et Voici les Meilleurs..."
+        "summary": "Nouveauté de Yassine Sdiri : 6 Claude Skills à Absolument Connaître en 2027..."
+    },
+    {
+        "id": "w4gWfOIdtZo",
+        "videoId": "w4gWfOIdtZo",
+        "title": "Anthropic a surpris son IA en train de mentir (actu IA)",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=w4gWfOIdtZo",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Anthropic a surpris son IA en train de mentir (actu IA)..."
+    },
+    {
+        "id": "uW1lgizIufA",
+        "videoId": "uW1lgizIufA",
+        "title": "Pourquoi ton prochain ordi coûte plus cher à cause de l'IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=uW1lgizIufA",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Pourquoi ton prochain ordi coûte plus cher à cause de l'IA #Shorts...",
+        "isShort": true
     },
     {
         "id": "QF16Jk8OieQ",
@@ -248,6 +327,17 @@ export const allVideos = [
         "category": "Vidéos Promotionnelles",
         "summary": "Nouveauté de Thomas Berton : Arrête de surveiller tes IA #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "WZtWJhhWdgU",
+        "videoId": "WZtWJhhWdgU",
+        "title": "Formation Business IA : comment trouver des clients en 2027",
+        "author": "Ludo Salenne",
+        "source": "@LudovicSalenne",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=WZtWJhhWdgU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Ludo Salenne : Formation Business IA : comment trouver des clients en 2027..."
     },
     {
         "id": "xh8rswDCwDA",
@@ -808,28 +898,6 @@ export const allVideos = [
         "summary": "Nouveauté de Renaud Dékode : Google et Anthropic s'y mettent : votre prochain collègue est une IA !..."
     },
     {
-        "id": "0MpV4SlyyYA",
-        "videoId": "0MpV4SlyyYA",
-        "title": "Google et Anthropic s'y mettent : votre prochain collègue est une IA ! + On épluche Nano Banana 3",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=0MpV4SlyyYA",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Google et Anthropic s'y mettent : votre prochain collègue est une IA ! + On épluche Nano Banana 3..."
-    },
-    {
-        "id": "3ZaXir4Nvwc",
-        "videoId": "3ZaXir4Nvwc",
-        "title": "Les puces Nvidia ont filé en Chine",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=3ZaXir4Nvwc",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Les puces Nvidia ont filé en Chine..."
-    },
-    {
         "id": "0BA_49R3O8M",
         "videoId": "0BA_49R3O8M",
         "title": "57 milliards de paramètres sur 8go de VRAM 📈😳",
@@ -951,30 +1019,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=vvkamQwdkew",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Cet outil te prévient quand un produit revient en stock..."
-    },
-    {
-        "id": "L9Yl6Kt37q0",
-        "videoId": "L9Yl6Kt37q0",
-        "title": "Le meilleur skill ne s'écrit pas #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=L9Yl6Kt37q0",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Le meilleur skill ne s'écrit pas #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "hEHLFKgJA8s",
-        "videoId": "hEHLFKgJA8s",
-        "title": "Le pirate de Hugging Face, c'était OpenAI #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=hEHLFKgJA8s",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Le pirate de Hugging Face, c'était OpenAI #Shorts...",
-        "isShort": true
     },
     {
         "id": "xnGECP1-t4k",
@@ -1283,17 +1327,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=s14ugT5IFaQ",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Le Spotify Wrapped de Claude, gratuit et en français #claude #ia..."
-    },
-    {
-        "id": "Uo-r3pvscAM",
-        "videoId": "Uo-r3pvscAM",
-        "title": "La nouvelle ère de l'IA vient de commencer",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=Uo-r3pvscAM",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : La nouvelle ère de l'IA vient de commencer..."
     },
     {
         "id": "ZhAzckEkk5U",
@@ -1626,17 +1659,6 @@ export const allVideos = [
         "summary": "Nouveauté de Elliott Pierret : J'ai créé +200 Skills. Voici ce que personne ne dit !..."
     },
     {
-        "id": "ytFrpPc-Kes",
-        "videoId": "ytFrpPc-Kes",
-        "title": "L’open source vient de changer de camp (actu IA)",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-26",
-        "url": "https://www.youtube.com/watch?v=ytFrpPc-Kes",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : L’open source vient de changer de camp (actu IA)..."
-    },
-    {
         "id": "2sGN4FJ-3nU",
         "videoId": "2sGN4FJ-3nU",
         "title": "Comment Faire Écrire l'IA Vraiment Comme Vous",
@@ -1967,17 +1989,6 @@ export const allVideos = [
         "summary": "Nouveauté de Elliott Pierret : 5 compétences à connaitre dans l'IA !..."
     },
     {
-        "id": "uflwSMEmTJ0",
-        "videoId": "uflwSMEmTJ0",
-        "title": "Grosse nouveauté ChatGPT : les pages ENTREPRISE #chatgpt #outilsIA #intelligenceartificielle",
-        "author": "Ludo Salenne",
-        "source": "@LudovicSalenne",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=uflwSMEmTJ0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : Grosse nouveauté ChatGPT : les pages ENTREPRISE #chatgpt #outilsIA #intelligenceartificielle..."
-    },
-    {
         "id": "BkJcDka6x48",
         "videoId": "BkJcDka6x48",
         "title": "15 pièges à éviter pour maîtriser Claude !",
@@ -2053,17 +2064,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=WMN1Ugsb15E",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : Voici l’IA à Absolument Connaître en 2027 (personne n’en parle)..."
-    },
-    {
-        "id": "hAgA4yxbBxM",
-        "videoId": "hAgA4yxbBxM",
-        "title": "Créer site web incroyable avec l'IA !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-02",
-        "url": "https://www.youtube.com/watch?v=hAgA4yxbBxM",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Créer site web incroyable avec l'IA !..."
     },
     {
         "id": "KPmcL49NDgw",
