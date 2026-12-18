@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-17T12:16:48.458Z
+// Fichier généré automatiquement le 2026-12-18T11:55:30.353Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "12:16:48 PM 12/17/2026";
+export const lastUpdate = "11:55:30 AM 12/18/2026";
 
 export const sources = [
     {
@@ -172,6 +172,73 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "X7pLgk1Guzw",
+        "videoId": "X7pLgk1Guzw",
+        "title": "Mistral 5 défie la Chine, les IA US dans la panade ! + Noël sur Renaud Dékode",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=X7pLgk1Guzw",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Mistral 5 défie la Chine, les IA US dans la panade ! + Noël sur Renaud Dékode..."
+    },
+    {
+        "id": "AVvRAJAvFAc",
+        "videoId": "AVvRAJAvFAc",
+        "title": "Tesla : feu vert sous conditions",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=AVvRAJAvFAc",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Tesla : feu vert sous conditions..."
+    },
+    {
+        "id": "Ou6wRn7jrmQ",
+        "videoId": "Ou6wRn7jrmQ",
+        "title": "J'ai donné ce rush à Claude, voilà ce qu'il m'a rendu",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=Ou6wRn7jrmQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : J'ai donné ce rush à Claude, voilà ce qu'il m'a rendu..."
+    },
+    {
+        "id": "5emW8ec6nyc",
+        "videoId": "5emW8ec6nyc",
+        "title": "Scroller pendant que Claude code #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=5emW8ec6nyc",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Scroller pendant que Claude code #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "3Yx3LbDolBA",
+        "videoId": "3Yx3LbDolBA",
+        "title": "Trie tous les documents de ton PC en 1 min !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=3Yx3LbDolBA",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Trie tous les documents de ton PC en 1 min !..."
+    },
+    {
+        "id": "syzZXsfLRUk",
+        "videoId": "syzZXsfLRUk",
+        "title": "IA et recherche médicale : ce qui change vraiment, vu de l'Inserm",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=syzZXsfLRUk",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : IA et recherche médicale : ce qui change vraiment, vu de l'Inserm..."
+    },
+    {
         "id": "TAFX0F7Kedg",
         "videoId": "TAFX0F7Kedg",
         "title": "JEPA : un doctorant défie LeCun",
@@ -181,6 +248,40 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=TAFX0F7Kedg",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : JEPA : un doctorant défie LeCun..."
+    },
+    {
+        "id": "gS03wBtFqPs",
+        "videoId": "gS03wBtFqPs",
+        "title": "DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=gS03wBtFqPs",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)..."
+    },
+    {
+        "id": "KbQZ6jouIuo",
+        "videoId": "KbQZ6jouIuo",
+        "title": "Il refait n'importe quel logiciel avec l'IA",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=KbQZ6jouIuo",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Il refait n'importe quel logiciel avec l'IA..."
+    },
+    {
+        "id": "ZHtzzJawkeU",
+        "videoId": "ZHtzzJawkeU",
+        "title": "Ton IA est un ordinateur sans applis #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=ZHtzzJawkeU",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Ton IA est un ordinateur sans applis #Shorts...",
+        "isShort": true
     },
     {
         "id": "OAIZKZyr1t8",
@@ -193,6 +294,28 @@ export const allVideos = [
         "category": "Vidéos Promotionnelles",
         "summary": "Nouveauté de Thomas Berton : Ces IA ont décidé de se sacrifier #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "tkuz7LQ1T8g",
+        "videoId": "tkuz7LQ1T8g",
+        "title": "Claude Code moins cher : le plugin gratuit de Microsoft #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=tkuz7LQ1T8g",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Claude Code moins cher : le plugin gratuit de Microsoft #claude #ia..."
+    },
+    {
+        "id": "ccLUP5g__S0",
+        "videoId": "ccLUP5g__S0",
+        "title": "Pourquoi tes vidéos montées avec Claude se ressemblent toutes",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-17",
+        "url": "https://www.youtube.com/watch?v=ccLUP5g__S0",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Pourquoi tes vidéos montées avec Claude se ressemblent toutes..."
     },
     {
         "id": "RzE9jR2-zX4",
@@ -786,28 +909,6 @@ export const allVideos = [
         "summary": "Nouveauté de Henri · ExplorIA : Tu n’as plus besoin de payer une centaine d’euros des clé API !..."
     },
     {
-        "id": "6l0oTR5SQQU",
-        "videoId": "6l0oTR5SQQU",
-        "title": "On épluche Nano Banana 3 !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=6l0oTR5SQQU",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : On épluche Nano Banana 3 !..."
-    },
-    {
-        "id": "KmKNL-zcsj0",
-        "videoId": "KmKNL-zcsj0",
-        "title": "Google donne un compte à l’IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=KmKNL-zcsj0",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Google donne un compte à l’IA..."
-    },
-    {
         "id": "ubEt43SOYzw",
         "videoId": "ubEt43SOYzw",
         "title": "AirDrop entre ton iPhone et ton PC Windows, gratuitement",
@@ -887,17 +988,6 @@ export const allVideos = [
         "summary": "Nouveauté de Elliott Pierret : La tier list pour maîtriser Claude !..."
     },
     {
-        "id": "m58RJ8GeCRA",
-        "videoId": "m58RJ8GeCRA",
-        "title": "Google et Anthropic s'y mettent : votre prochain collègue est une IA !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=m58RJ8GeCRA",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Google et Anthropic s'y mettent : votre prochain collègue est une IA !..."
-    },
-    {
         "id": "0BA_49R3O8M",
         "videoId": "0BA_49R3O8M",
         "title": "57 milliards de paramètres sur 8go de VRAM 📈😳",
@@ -940,30 +1030,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=iocBsJjFMDU",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Ce podcast a été monté par Claude (avant / après)..."
-    },
-    {
-        "id": "PjizKg6ioeQ",
-        "videoId": "PjizKg6ioeQ",
-        "title": "Claude invente un jeu jamais vu #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=PjizKg6ioeQ",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Claude invente un jeu jamais vu #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "euTh4yqQD_s",
-        "videoId": "euTh4yqQD_s",
-        "title": "Claude code des vidéos 3D sans IA vidéo #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=euTh4yqQD_s",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Claude code des vidéos 3D sans IA vidéo #Shorts...",
-        "isShort": true
     },
     {
         "id": "qaUuQPD2cJ8",
@@ -1285,17 +1351,6 @@ export const allVideos = [
         "summary": "Nouveauté de Eliott Meunier : Anthropic bientôt l’entreprise la plus rentable du monde ? #actu..."
     },
     {
-        "id": "wxUytbHK7F4",
-        "videoId": "wxUytbHK7F4",
-        "title": "Ton vieux téléphone devient un Stream Deck gratuit",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-06",
-        "url": "https://www.youtube.com/watch?v=wxUytbHK7F4",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Ton vieux téléphone devient un Stream Deck gratuit..."
-    },
-    {
         "id": "BizuKknPsBc",
         "videoId": "BizuKknPsBc",
         "title": "Et si on vivait dans une Simulation IA ? (7 indices troublants)",
@@ -1349,17 +1404,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=CQFrnUx1i2s",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Claude : Le nouveau théorème..."
-    },
-    {
-        "id": "Pc727InUGwU",
-        "videoId": "Pc727InUGwU",
-        "title": "Ton jeu sur ta Xbox avec Claude : l'outil gratuit de Microsoft",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=Pc727InUGwU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Ton jeu sur ta Xbox avec Claude : l'outil gratuit de Microsoft..."
     },
     {
         "id": "7AVm_KYL5mU",
@@ -1437,28 +1481,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Nvg2cndEvyU",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : 5 Agents IA Qui Vont Changer Votre Vie en 2027..."
-    },
-    {
-        "id": "591bQswhNVE",
-        "videoId": "591bQswhNVE",
-        "title": "J'ai testé les 10 meilleurs et pires usages de Claude Code au quotidien",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=591bQswhNVE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : J'ai testé les 10 meilleurs et pires usages de Claude Code au quotidien..."
-    },
-    {
-        "id": "78CsfHYxyOs",
-        "videoId": "78CsfHYxyOs",
-        "title": "Tes limites Claude Code durent plus longtemps avec ces plugins #claudecode #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=78CsfHYxyOs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Tes limites Claude Code durent plus longtemps avec ces plugins #claudecode #ia..."
     },
     {
         "id": "9DndD57Glqg",
@@ -1734,17 +1756,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=BJ0pX_RqneY",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Olares One : ce MONSTRE fait tourner mes agents IA en local..."
-    },
-    {
-        "id": "xtA6J2yV7vo",
-        "videoId": "xtA6J2yV7vo",
-        "title": "Claude vient de résoudre un mystère des trous noirs",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-23",
-        "url": "https://www.youtube.com/watch?v=xtA6J2yV7vo",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Claude vient de résoudre un mystère des trous noirs..."
     },
     {
         "id": "kMIBqLAaQQ4",
@@ -2044,17 +2055,6 @@ export const allVideos = [
         "summary": "Nouveauté de Simon Music : 18 façons BIZARRE d'utiliser Claude en 2027...."
     },
     {
-        "id": "Hygvqh8Mw7k",
-        "videoId": "Hygvqh8Mw7k",
-        "title": "3 vidéos pour maîtriser les Agents IA !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-04",
-        "url": "https://www.youtube.com/watch?v=Hygvqh8Mw7k",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : 3 vidéos pour maîtriser les Agents IA !..."
-    },
-    {
         "id": "WMN1Ugsb15E",
         "videoId": "WMN1Ugsb15E",
         "title": "Voici l’IA à Absolument Connaître en 2027 (personne n’en parle)",
@@ -2185,27 +2185,5 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=CQqwNfvvqWc",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Claude code devient facile quand tu comprend ça..."
-    },
-    {
-        "id": "5CqDnR-r7Xs",
-        "videoId": "5CqDnR-r7Xs",
-        "title": "LA SEULE COMPÉTENCE QUE L'IA NE REMPLACERA PAS.",
-        "author": "Simon Music",
-        "source": "@Simon_bcome",
-        "date": "2026-10-18",
-        "url": "https://www.youtube.com/watch?v=5CqDnR-r7Xs",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Simon Music : LA SEULE COMPÉTENCE QUE L'IA NE REMPLACERA PAS...."
-    },
-    {
-        "id": "lvadUitdsA4",
-        "videoId": "lvadUitdsA4",
-        "title": "Personne ne se rend compte de ce que les dirigeants IA préparent",
-        "author": "Yassine Sdiri",
-        "source": "@yassine-sdiri",
-        "date": "2026-10-18",
-        "url": "https://www.youtube.com/watch?v=lvadUitdsA4",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Yassine Sdiri : Personne ne se rend compte de ce que les dirigeants IA préparent..."
     }
 ];
