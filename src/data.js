@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-25T12:58:54.928Z
+// Fichier généré automatiquement le 2026-12-26T12:20:22.601Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "12:58:54 PM 12/25/2026";
+export const lastUpdate = "12:20:22 PM 12/26/2026";
 
 export const sources = [
     {
@@ -172,6 +172,40 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "31_Jex9ELLU",
+        "videoId": "31_Jex9ELLU",
+        "title": "5 compétences IA pour prendre de l’avance en 2027 !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=31_Jex9ELLU",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : 5 compétences IA pour prendre de l’avance en 2027 !..."
+    },
+    {
+        "id": "KHxPyvtZ-Zk",
+        "videoId": "KHxPyvtZ-Zk",
+        "title": "Anthropic a arrêté de créer des agents IA (voici ce qu'ils font maintenant)",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=KHxPyvtZ-Zk",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Anthropic a arrêté de créer des agents IA (voici ce qu'ils font maintenant)..."
+    },
+    {
+        "id": "6wFJAQiB1ek",
+        "videoId": "6wFJAQiB1ek",
+        "title": "3 ans et demi de n8n, tout arrêté #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=6wFJAQiB1ek",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : 3 ans et demi de n8n, tout arrêté #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "qyaa-Ag9hgE",
         "videoId": "qyaa-Ag9hgE",
         "title": "Ce skill Claude permet de construire un vrai moteur en 3D !",
@@ -216,6 +250,17 @@ export const allVideos = [
         "summary": "Nouveauté de Lucas Reverdy : Comment Créer des Pubs Ultra-Réalistes avec Muse Video 2 (Méthode Complète)..."
     },
     {
+        "id": "SWoFOMq4_FA",
+        "videoId": "SWoFOMq4_FA",
+        "title": "Notion gratuit : l'alternative open source installée sur ton PC",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=SWoFOMq4_FA",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Notion gratuit : l'alternative open source installée sur ton PC..."
+    },
+    {
         "id": "iw-RusOnEWE",
         "videoId": "iw-RusOnEWE",
         "title": "La commande à relire avant de dire oui #Shorts",
@@ -226,6 +271,28 @@ export const allVideos = [
         "category": "Vidéos Promotionnelles",
         "summary": "Nouveauté de Thomas Berton : La commande à relire avant de dire oui #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "4d8IEK9pcsY",
+        "videoId": "4d8IEK9pcsY",
+        "title": "Claude a codé 4 fois le même jeu : le plus cher finit dernier #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=4d8IEK9pcsY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Claude a codé 4 fois le même jeu : le plus cher finit dernier #claude #ia..."
+    },
+    {
+        "id": "gqp-Krdli8c",
+        "videoId": "gqp-Krdli8c",
+        "title": "Claude Opus 5.6 réalise une scène d'animé",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=gqp-Krdli8c",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : Claude Opus 5.6 réalise une scène d'animé..."
     },
     {
         "id": "4jN4KdmN9yA",
@@ -468,28 +535,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=nbhQ9z_lCAE",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Dingue....."
-    },
-    {
-        "id": "BUdPXQWvJsA",
-        "videoId": "BUdPXQWvJsA",
-        "title": "Incroyable.",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=BUdPXQWvJsA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Incroyable...."
-    },
-    {
-        "id": "2ZaaptvdcKo",
-        "videoId": "2ZaaptvdcKo",
-        "title": "Tu l’avais vu ?..",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=2ZaaptvdcKo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Tu l’avais vu ?....."
     },
     {
         "id": "o33UlyLXsYU",
@@ -1427,28 +1472,6 @@ export const allVideos = [
         "summary": "Nouveauté de iAlan : 703 prompts pour transformer ton IA en motion designer (gratuit)..."
     },
     {
-        "id": "jgVErdXn758",
-        "videoId": "jgVErdXn758",
-        "title": "Ce podcast a été monté par Claude (avant / après)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=jgVErdXn758",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Ce podcast a été monté par Claude (avant / après)..."
-    },
-    {
-        "id": "58_Z0tqMft8",
-        "videoId": "58_Z0tqMft8",
-        "title": "Copier le montage de n'importe quel créateur avec Claude Code #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=58_Z0tqMft8",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Copier le montage de n'importe quel créateur avec Claude Code #claude #ia..."
-    },
-    {
         "id": "AuQOOYUKjRk",
         "videoId": "AuQOOYUKjRk",
         "title": "La tier list pour maîtriser Claude !",
@@ -1491,17 +1514,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=VNP1_dzNSjE",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Nano Banana 3 : vraiment mieux que ChatGPT, ou juste différent ?..."
-    },
-    {
-        "id": "18UR6xJC5R0",
-        "videoId": "18UR6xJC5R0",
-        "title": "Les 5 astuces ultime pour Copilot !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=18UR6xJC5R0",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Les 5 astuces ultime pour Copilot !..."
     },
     {
         "id": "shZFPfTaIJc",
@@ -2162,16 +2174,5 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=vcphkoQa_Tg",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Ce que j’apprendrais à la place du Prompt Engineering en 2027...."
-    },
-    {
-        "id": "N0hmPzVKwrk",
-        "videoId": "N0hmPzVKwrk",
-        "title": "Créer du contenu n’est pas le problème. C’est tout le reste.",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-26",
-        "url": "https://www.youtube.com/watch?v=N0hmPzVKwrk",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Créer du contenu n’est pas le problème. C’est tout le reste...."
     }
 ];
