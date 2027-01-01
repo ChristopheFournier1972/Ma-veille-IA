@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-31T13:50:12.811Z
+// Fichier généré automatiquement le 2027-01-01T14:26:24.598Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "1:50:12 PM 12/31/2026";
+export const lastUpdate = "2:26:24 PM 1/1/2027";
 
 export const sources = [
     {
@@ -172,6 +172,53 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "BSox6KBmoME",
+        "videoId": "BSox6KBmoME",
+        "title": "10 ans de recherche refaits en 2 jours par une IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=BSox6KBmoME",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : 10 ans de recherche refaits en 2 jours par une IA #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "n0J-4Rf0zXE",
+        "videoId": "n0J-4Rf0zXE",
+        "title": "Son imprimante était morte, Claude l'a sauvée #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=n0J-4Rf0zXE",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Son imprimante était morte, Claude l'a sauvée #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "zkHUoYOU2lg",
+        "videoId": "zkHUoYOU2lg",
+        "title": "341 € d'économie pour apprendre l'IA en 2027 #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=zkHUoYOU2lg",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : 341 € d'économie pour apprendre l'IA en 2027 #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "qUU24-rmHBo",
+        "videoId": "qUU24-rmHBo",
+        "title": "Claude peut maintenant regarder des vidéos YouTube à ta place et apprendre n'importe quel skill !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=qUU24-rmHBo",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Claude peut maintenant regarder des vidéos YouTube à ta place et apprendre n'importe quel skill !..."
+    },
+    {
         "id": "FwwpEhiWA8M",
         "videoId": "FwwpEhiWA8M",
         "title": "Claude vient de tuer Lovable !",
@@ -203,6 +250,53 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=pVWrI-sPLHA",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Les prédictions chocs pour l'IA en 2027 !..."
+    },
+    {
+        "id": "P5FTXsoPeoU",
+        "videoId": "P5FTXsoPeoU",
+        "title": "L'homme qui a sauvé le monde en 1983",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=P5FTXsoPeoU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : L'homme qui a sauvé le monde en 1983..."
+    },
+    {
+        "id": "0M4KoUPCMUs",
+        "videoId": "0M4KoUPCMUs",
+        "title": "Son bracelet WHOOP sans abonnement, grâce à Claude #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=0M4KoUPCMUs",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Son bracelet WHOOP sans abonnement, grâce à Claude #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "3GnfrT8h8dg",
+        "videoId": "3GnfrT8h8dg",
+        "title": "La fausse visio des pirates nord-coréens #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=3GnfrT8h8dg",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : La fausse visio des pirates nord-coréens #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "v8GuHmjbH-U",
+        "videoId": "v8GuHmjbH-U",
+        "title": "Toute sa maison en 3D dans la barre de son Mac #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=v8GuHmjbH-U",
+        "category": "Vidéos Promotionnelles",
+        "summary": "Nouveauté de Thomas Berton : Toute sa maison en 3D dans la barre de son Mac #Shorts...",
+        "isShort": true
     },
     {
         "id": "jVnlBMuvMvA",
@@ -239,6 +333,17 @@ export const allVideos = [
         "category": "Vidéos Promotionnelles",
         "summary": "Nouveauté de Thomas Berton : 5 tonnes en équilibre sur 2 roues, pilotées par une IA #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "OOFu6PJszjw",
+        "videoId": "OOFu6PJszjw",
+        "title": "J'ai testé TOUS les efforts de Claude pour recréer AVENGERS DOOMSDAY",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-31",
+        "url": "https://www.youtube.com/watch?v=OOFu6PJszjw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : J'ai testé TOUS les efforts de Claude pour recréer AVENGERS DOOMSDAY..."
     },
     {
         "id": "Ni1ZIA0cMCo",
@@ -299,13 +404,13 @@ export const allVideos = [
     {
         "id": "tssVGiSDZIw",
         "videoId": "tssVGiSDZIw",
-        "title": "15 utilisations INSOLITES de Claude que tu dois connaître en 2027",
+        "title": "15 projets de DINGUES que Claude Code peut faire en 2027",
         "author": "Thomas Berton",
         "source": "@thomasbssh",
         "date": "2026-12-30",
         "url": "https://www.youtube.com/watch?v=tssVGiSDZIw",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : 15 utilisations INSOLITES de Claude que tu dois connaître en 2027..."
+        "summary": "Nouveauté de Thomas Berton : 15 projets de DINGUES que Claude Code peut faire en 2027..."
     },
     {
         "id": "Lyoaw_etHBQ",
@@ -466,30 +571,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "mh1SWPaax7I",
-        "videoId": "mh1SWPaax7I",
-        "title": "Ton Claude est bridé #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-28",
-        "url": "https://www.youtube.com/watch?v=mh1SWPaax7I",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Ton Claude est bridé #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "vFAuoufn-oo",
-        "videoId": "vFAuoufn-oo",
-        "title": "Ce skill gratuit peut voler tes mots de passe #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-28",
-        "url": "https://www.youtube.com/watch?v=vFAuoufn-oo",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Ce skill gratuit peut voler tes mots de passe #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "9eVqDR2GOUg",
         "videoId": "9eVqDR2GOUg",
         "title": "10 dépôts GitHub gratuits pour Claude en 2027 #claude #ia",
@@ -554,54 +635,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=gLCXHsmvUn4",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Personne ne commente tes vidéos ? Voilà pourquoi..."
-    },
-    {
-        "id": "iXmbHljHzTg",
-        "videoId": "iXmbHljHzTg",
-        "title": "Vendre ce système aux entreprises #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-27",
-        "url": "https://www.youtube.com/watch?v=iXmbHljHzTg",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Vendre ce système aux entreprises #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "sN14yJBNytE",
-        "videoId": "sN14yJBNytE",
-        "title": "Plus rien n'est caché : ce que ChatGPT sait lire #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-27",
-        "url": "https://www.youtube.com/watch?v=sN14yJBNytE",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Plus rien n'est caché : ce que ChatGPT sait lire #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "zBppMQsVwI0",
-        "videoId": "zBppMQsVwI0",
-        "title": "ChatGPT donne le prix de n'importe quelle voiture #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-27",
-        "url": "https://www.youtube.com/watch?v=zBppMQsVwI0",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT donne le prix de n'importe quelle voiture #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "3UYQWUM0-7U",
-        "videoId": "3UYQWUM0-7U",
-        "title": "Ce que ChatGPT sait sur toi, en 3 phrases #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-27",
-        "url": "https://www.youtube.com/watch?v=3UYQWUM0-7U",
-        "category": "Vidéos Promotionnelles",
-        "summary": "Nouveauté de Thomas Berton : Ce que ChatGPT sait sur toi, en 3 phrases #Shorts...",
-        "isShort": true
     },
     {
         "id": "31_Jex9ELLU",
@@ -1176,17 +1209,6 @@ export const allVideos = [
         "summary": "Nouveauté de Ludovic Nédélec : J’ai donné un budget de 10 € à Muse Video 2 et voici la pub qu’il m’a faite..."
     },
     {
-        "id": "angPDUk5C_s",
-        "videoId": "angPDUk5C_s",
-        "title": "Voici 7 livres de marketing transformés en skills pour Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=angPDUk5C_s",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Voici 7 livres de marketing transformés en skills pour Claude !..."
-    },
-    {
         "id": "zVMnPWPF5PA",
         "videoId": "zVMnPWPF5PA",
         "title": "5 IA que plus personne n'utilise !",
@@ -1352,17 +1374,6 @@ export const allVideos = [
         "summary": "Nouveauté de Nerdy Kings : DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)..."
     },
     {
-        "id": "KbQZ6jouIuo",
-        "videoId": "KbQZ6jouIuo",
-        "title": "Il refait n'importe quel logiciel avec l'IA",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-17",
-        "url": "https://www.youtube.com/watch?v=KbQZ6jouIuo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Il refait n'importe quel logiciel avec l'IA..."
-    },
-    {
         "id": "tkuz7LQ1T8g",
         "videoId": "tkuz7LQ1T8g",
         "title": "Claude Code moins cher : le plugin gratuit de Microsoft #claude #ia",
@@ -1372,17 +1383,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=tkuz7LQ1T8g",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Claude Code moins cher : le plugin gratuit de Microsoft #claude #ia..."
-    },
-    {
-        "id": "ccLUP5g__S0",
-        "videoId": "ccLUP5g__S0",
-        "title": "Arrête de monter tes vidéos avec Claude Code sans méthode concrète",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-17",
-        "url": "https://www.youtube.com/watch?v=ccLUP5g__S0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Arrête de monter tes vidéos avec Claude Code sans méthode concrète..."
     },
     {
         "id": "PLtaLHJSWvk",
@@ -2197,16 +2197,5 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=RWPl7MUbn38",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Vous utilisez NotebookLM à 20 % (cette extension débloque le reste)..."
-    },
-    {
-        "id": "rjHf_t5qkt4",
-        "videoId": "rjHf_t5qkt4",
-        "title": "Livrer un outil IA à 5 000 € à une PME avec Claude Code (De A à Z)",
-        "author": "Simon Music",
-        "source": "@Simon_bcome",
-        "date": "2026-11-01",
-        "url": "https://www.youtube.com/watch?v=rjHf_t5qkt4",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Simon Music : Livrer un outil IA à 5 000 € à une PME avec Claude Code (De A à Z)..."
     }
 ];
